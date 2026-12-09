@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Singly Linked List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Circular Singly Linked List</h1>
+        <p>Interactive CSLL operations</p>
+
+        <div class="controls">
+            <input type="number" id="value" placeholder="Enter value">
+
+            <button onclick="insertBeginning()">Insert Beginning</button>
+            <button onclick="insertEnd()">Insert End</button>
+            <button onclick="deleteBeginning()">Delete Beginning</button>
+            <button onclick="deleteValue()">Delete Value</button>
+            <button onclick="displayList()">Traverse</button>
+            <button onclick="resetList()">Reset</button>
+        </div>
+
+        <h2>Visualization</h2>
+        <div id="visual" class="visual">
+            List is empty
+        </div>
+
+        <p id="message">Ready</p>
+        <p id="count">Nodes: 0 / 5</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

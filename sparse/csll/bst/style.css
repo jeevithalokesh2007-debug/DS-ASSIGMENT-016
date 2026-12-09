@@ -1,0 +1,161 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 20px;
+    color: #17243a;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+.controls {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input {
+    padding: 11px;
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#message {
+    margin: 15px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.tree-container {
+    width: 100%;
+    min-height: 280px;
+    overflow-x: auto;
+    padding: 25px 10px;
+}
+
+.tree {
+    display: flex;
+    justify-content: center;
+    min-width: max-content;
+}
+
+.tree ul {
+    padding-top: 25px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding-left: 0;
+    margin: 0;
+}
+
+.tree li {
+    list-style: none;
+    text-align: center;
+    position: relative;
+    padding: 25px 8px 0;
+}
+
+.tree li::before,
+.tree li::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 25px;
+    border-top: 2px solid #94a3b8;
+}
+
+.tree li::before {
+    right: 50%;
+}
+
+.tree li::after {
+    left: 50%;
+    border-left: 2px solid #94a3b8;
+}
+
+.tree li:only-child::before,
+.tree li:only-child::after {
+    display: none;
+}
+
+.tree li:first-child::before,
+.tree li:last-child::after {
+    border: none;
+}
+
+.tree li:last-child::before {
+    border-right: 2px solid #94a3b8;
+    border-radius: 0 6px 0 0;
+}
+
+.tree li:first-child::after {
+    border-radius: 6px 0 0 0;
+}
+
+.tree ul ul::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 25px;
+    border-left: 2px solid #94a3b8;
+}
+
+.node {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    border: 3px solid #bfdbfe;
+}
+
+.node.highlight {
+    background: #16a34a;
+    border-color: #bbf7d0;
+}
+
+.info {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eff6ff;
+    border-radius: 8px;
+}

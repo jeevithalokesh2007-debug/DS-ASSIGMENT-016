@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sparse Matrix Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Sparse Matrix Visualizer</h1>
+    <p>Maximum size: 5 × 5 | Maximum non-zero elements: 5</p>
+
+    <h3>Matrix Dimensions</h3>
+    <input type="number" id="rows" placeholder="Rows" min="1" max="5" value="3">
+    <input type="number" id="cols" placeholder="Columns" min="1" max="5" value="3">
+    <button onclick="createMatrix()">Create Matrix</button>
+
+    <h3>Insert / Update Element</h3>
+    <input type="number" id="row" placeholder="Row index">
+    <input type="number" id="col" placeholder="Column index">
+    <input type="number" id="value" placeholder="Value">
+
+    <br>
+    <button onclick="insertElement()">Insert / Update</button>
+    <button onclick="deleteElement()">Delete</button>
+    <button onclick="resetMatrix()">Reset</button>
+
+    <p id="message"></p>
+
+    <h3>Original Matrix</h3>
+    <div id="matrix"></div>
+
+    <h3>Triplet Representation</h3>
+    <div id="triplet"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

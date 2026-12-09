@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Visualizer</title>
+    <link rel="stylesheet" href="stack.css">
+</head>
+<body>
+
+<header>
+    <h1>STACK <span>VISUALIZER</span></h1>
+    <p>DSA INTERACTIVE LEARNING</p>
+</header>
+
+<main>
+    <section class="intro">
+        <h2>Explore LIFO Data Structure</h2>
+        <p>Last In, First Out — the last element inserted is the first element removed.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Stack Operations</h2>
+
+        <div class="input-area">
+            <input type="number" id="elementInput"
+                   placeholder="Enter an element">
+
+            <button id="pushBtn">Push</button>
+            <button id="popBtn">Pop</button>
+            <button id="peekBtn">Peek</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <p class="capacity">Stack Capacity: 5 elements</p>
+
+        <div class="stack-info">
+            <div>
+                <small>TOP POSITION</small>
+                <strong id="topValue">-1</strong>
+            </div>
+            <div>
+                <small>ELEMENTS</small>
+                <strong id="countValue">0 / 5</strong>
+            </div>
+        </div>
+
+        <h3>Stack Visualization</h3>
+
+        <div class="stack-area">
+            <div id="stackContainer" class="stack-container"></div>
+            <div class="stack-base"></div>
+        </div>
+
+        <div id="message" class="message">
+            Stack is empty. Push an element to begin.
+        </div>
+
+        <button id="displayBtn" class="display-btn">
+            Display Stack
+        </button>
+    </section>
+
+    <section class="panel">
+        <h2>Operation Explanation</h2>
+        <p id="explanation">
+            A stack follows the LIFO principle.
+        </p>
+    </section>
+
+    <section class="panel">
+        <h2>Stack Rules</h2>
+        <ul>
+            <li>Insertion takes place at the TOP.</li>
+            <li>Deletion takes place from the TOP.</li>
+            <li>Overflow occurs when the stack is full.</li>
+            <li>Underflow occurs when the stack is empty.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    DSA MINI PROJECT | STACK VISUALIZER
+</footer>
+
+<script src="stack.js"></script>
+</body>
+</html>

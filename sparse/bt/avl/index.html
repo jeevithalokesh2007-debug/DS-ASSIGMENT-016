@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVL Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AVL Tree Visualizer</h1>
+    <p>Self-balancing Binary Search Tree</p>
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter a value">
+
+        <button onclick="insertNode()">Insert</button>
+        <button onclick="searchNode()">Search</button>
+        <button onclick="deleteNode()">Delete</button>
+        <button onclick="resetTree()">Reset</button>
+    </div>
+
+    <div id="message">Enter a value to create the AVL Tree.</div>
+
+    <div id="tree" class="tree-container"></div>
+
+    <div class="info">
+        <h3>AVL Tree Properties</h3>
+        <p>Balance Factor = Height of Left Subtree - Height of Right Subtree</p>
+        <p>Allowed Balance Factors: -1, 0, +1</p>
+        <p>LL, RR, LR and RL rotations maintain balance.</p>
+        <p id="count">Total Nodes: 0</p>
+    </div>
+
+    <div class="rotation-info">
+        <h3>AVL Rotations</h3>
+        <p>LL Rotation – Right Rotation</p>
+        <p>RR Rotation – Left Rotation</p>
+        <p>LR Rotation – Left Rotation followed by Right Rotation</p>
+        <p>RL Rotation – Right Rotation followed by Left Rotation</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

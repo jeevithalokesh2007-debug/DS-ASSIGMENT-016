@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tower of Hanoi Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">TOWER <span>OF HANOI</span></div>
+    <div class="tagline">DSA INTERACTIVE VISUALIZER</div>
+</header>
+
+<main class="dashboard">
+
+    <section class="intro">
+        <div>
+            <p class="eyebrow">DATA STRUCTURES & ALGORITHMS</p>
+            <h1>Master the <span>Recursion.</span></h1>
+            <p class="subtitle">
+                Explore the Tower of Hanoi puzzle, one move at a time.
+            </p>
+        </div>
+        <div class="formula">
+            <small>MINIMUM MOVES</small>
+            <strong>2<sup>n</sup> - 1</strong>
+        </div>
+    </section>
+
+    <section class="workspace">
+
+        <aside class="panel controls">
+            <h2>Configuration</h2>
+
+            <label for="diskCount">Number of disks</label>
+            <select id="diskCount">
+                <option value="3">3 Disks</option>
+                <option value="4" selected>4 Disks</option>
+                <option value="5">5 Disks</option>
+                <option value="6">6 Disks</option>
+            </select>
+
+            <label for="speed">Animation speed</label>
+            <select id="speed">
+                <option value="1200">Slow</option>
+                <option value="650" selected>Medium</option>
+                <option value="250">Fast</option>
+            </select>
+
+            <div class="button-group">
+                <button id="startBtn" class="primary">▶ Start</button>
+                <button id="pauseBtn">Ⅱ Pause</button>
+                <button id="resumeBtn">▶ Resume</button>
+                <button id="resetBtn" class="reset">↻ Reset</button>
+            </div>
+
+            <div class="step-buttons">
+                <button id="prevBtn">← Previous</button>
+                <button id="nextBtn">Next →</button>
+            </div>
+
+            <div class="tip">
+                <strong>Remember!</strong>
+                <p>Only one disk can move at a time. A larger disk can never sit on a smaller disk.</p>
+            </div>
+        </aside>
+
+        <section class="panel visual-panel">
+            <div class="panel-heading">
+                <h2>Visualization Arena</h2>
+                <span class="live-status" id="status">READY</span>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <small>CURRENT MOVE</small>
+                    <strong id="moveCount">0</strong>
+                </div>
+                <div class="stat">
+                    <small>MINIMUM MOVES</small>
+                    <strong id="minimumMoves">15</strong>
+                </div>
+                <div class="stat">
+                    <small>PROGRESS</small>
+                    <strong id="progress">0%</strong>
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="rods">
+                <div class="rod-area">
+                    <div class="rod" id="rodA"></div>
+                    <div class="base"></div>
+                    <h3>ROD A</h3>
+                    <small>SOURCE</small>
+                </div>
+
+                <div class="rod-area">
+                    <div class="rod" id="rodB"></div>
+                    <div class="base"></div>
+                    <h3>ROD B</h3>
+                    <small>AUXILIARY</small>
+                </div>
+
+                <div class="rod-area">
+                    <div class="rod" id="rodC"></div>
+                    <div class="base"></div>
+                    <h3>ROD C</h3>
+                    <small>DESTINATION</small>
+                </div>
+            </div>
+
+            <div class="movement">
+                <div class="movement-icon">↗</div>
+                <div>
+                    <small>MOVEMENT EXPLANATION</small>
+                    <p id="message">All disks are on Source rod A.</p>
+                </div>
+            </div>
+        </section>
+
+    </section>
+
+    <section class="panel rules">
+        <h2>How does it work?</h2>
+        <div class="rule-grid">
+            <div>
+                <span>01</span>
+                <h3>Move one disk</h3>
+                <p>Only the top disk of a rod can be moved.</p>
+            </div>
+            <div>
+                <span>02</span>
+                <h3>Follow the rules</h3>
+                <p>Never place a larger disk on a smaller disk.</p>
+            </div>
+            <div>
+                <span>03</span>
+                <h3>Reach the goal</h3>
+                <p>Move every disk from rod A to rod C.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel code-info">
+        <h2>Recursive Algorithm</h2>
+        <p>
+            The Tower of Hanoi is solved using recursion.
+            First, move the top n-1 disks to the auxiliary rod.
+            Then move the largest disk to the destination rod.
+            Finally, move the n-1 disks onto the destination rod.
+        </p>
+        <p class="code-note">
+            C implementation: <strong>tower_hanoi.c</strong>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    TOWER OF HANOI | DSA MINI PROJECT
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Visualizer</title>
+    <link rel="stylesheet" href="queue.css">
+</head>
+<body>
+
+<header>
+    <h1>QUEUE <span>VISUALIZER</span></h1>
+    <p>DSA INTERACTIVE LEARNING</p>
+</header>
+
+<main>
+    <section class="intro">
+        <h2>Explore FIFO Data Structure</h2>
+        <p>First In, First Out — the first element inserted is the first element removed.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Queue Operations</h2>
+
+        <div class="input-area">
+            <input type="number" id="elementInput"
+                   placeholder="Enter an element">
+
+            <button id="enqueueBtn">Enqueue</button>
+            <button id="dequeueBtn">Dequeue</button>
+            <button id="peekBtn">Peek</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <p class="capacity">Queue Capacity: 5 elements</p>
+
+        <div class="queue-info">
+            <div>
+                <small>FRONT</small>
+                <strong id="frontValue">-1</strong>
+            </div>
+            <div>
+                <small>REAR</small>
+                <strong id="rearValue">-1</strong>
+            </div>
+            <div>
+                <small>ELEMENTS</small>
+                <strong id="countValue">0 / 5</strong>
+            </div>
+        </div>
+
+        <h3>Queue Visualization</h3>
+
+        <div class="queue-labels">
+            <span>FRONT →</span>
+            <span>→ REAR</span>
+        </div>
+
+        <div id="queueContainer" class="queue-container"></div>
+
+        <div id="message" class="message">
+            Queue is empty. Enter an element to begin.
+        </div>
+
+        <button id="displayBtn" class="display-btn">
+            Display Queue
+        </button>
+    </section>
+
+    <section class="panel explanation">
+        <h2>Operation Explanation</h2>
+        <p id="explanation">
+            A queue follows the FIFO principle.
+        </p>
+    </section>
+
+    <section class="panel">
+        <h2>Queue Rules</h2>
+        <ul>
+            <li>Insertion takes place at the REAR.</li>
+            <li>Deletion takes place at the FRONT.</li>
+            <li>Overflow occurs when the queue is full.</li>
+            <li>Underflow occurs when the queue is empty.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    DSA MINI PROJECT | QUEUE VISUALIZER
+</footer>
+
+<script src="queue.js"></script>
+</body>
+</html>
